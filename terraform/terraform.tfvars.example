@@ -1,0 +1,6 @@
+proxmox_endpoint = "https://pve01.example.invalid:8006/"
+allow_insecure_tls = false
+node_names = ["PVE01", "PVE02", "PVE03", "PVE04", "PVE05"]
+datastore_id = "local-lvm"
+production_bridge = "vmbr0"
+storage_bridge = "vmbr1"
